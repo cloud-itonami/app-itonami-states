@@ -1,0 +1,33 @@
+{
+  "cid": "bafkreid2zbcmu3gulibrd27wa5424aynlbpqikzzpm63ptngkpeype3khi",
+  "verified": true,
+  "bytes": 406,
+  "receipt": {
+    "v": 1,
+    "receipt": {
+      "kind": 1,
+      "subject": "0x015512207ac844ca6cd45a0311ebf60779ae030d585f042b397b3db7cda653c987936a3a",
+      "size": 406,
+      "contentDigest": "0x7ac844ca6cd45a0311ebf60779ae030d585f042b397b3db7cda653c987936a3a",
+      "requestId": "0x57c990faa06c7d6466c940e0bfb4e7523109d5f07c83bb33bac3a144f71407f1",
+      "requester": "0xfbf674a02ecd27e3c1b236e86dc188939d9e8ad915471fef79e90fcf5839bd5e",
+      "reservationId": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "leaseId": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "pieceCommitment": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "policyRevision": "0x37b7004ec7c3f015c5ac1d8a643f403b5a1da82c668626444bdd99c24dce83c0",
+      "state": 1,
+      "storeClass": 1,
+      "acceptedAt": 1796079977875,
+      "retentionUntil": 0,
+      "keyId": "0xad062e68a246d01a369edc6d3713cbbc737b8469208796e52b8c6e943e92eafc",
+      "keyEpoch": 1
+    },
+    "sig": {
+      "alg": "Ed25519",
+      "key": "0xad062e68a246d01a369edc6d3713cbbc737b8469208796e52b8c6e943e92eafc",
+      "sig": "46FFfjEFsdvZndRI0JVEPlh5UyUgZBqSO1KvGPqX35GcO1G0IIO5kQ_L6rMKGaCLe8loHlXLALnpD86btHgSCA"
+    }
+  },
+  "receiptCid": "bafyreiakoniu6e2jlkl6cmplk442vgax24ilaqijq4opdkwbwilyfhhjdi",
+  "receiptVerified": true
+}

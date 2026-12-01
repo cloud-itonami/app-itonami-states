@@ -4,8 +4,10 @@
 ;; Each :cid is the single-raw-block identifier CIDv1, codec raw (0x55),
 ;; multihash sha2-256, multibase base32 lower-case without padding (prefix "b"):
 ;;   "b" + base32(0x01 0x55 0x12 0x20 || sha256(file-bytes)).
-;; It says nothing about whether the block is accepted or available on any network.
-;; A later, separately approved upload can be checked against this file. Nothing is uploaded here.
+;; All 857 rows were put on 2026-12-01 (tenant ontology-vocab, storeClass 1)
+;; with read-back verification and a signed receipt each; receipts live in
+;; storage/yataverse-receipts/ (AWAI-4236). A row still says nothing about
+;; later availability: re-verify presence with `yataverse verify <cid>` when it matters.
 ;;
 ;; In scope: every committed *.ndjson file under data/gov/ (one row each, with
 ;; :rows = number of non-empty lines) plus scripts/static-profile-data.json (no :rows).
