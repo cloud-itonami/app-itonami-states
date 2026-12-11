@@ -68,7 +68,9 @@ here so the next person does not rediscover them.
    `kotodama.jsonld` files with minimal stubs. See quickstart §4.
    **Do not run it against the repository.**
 3. **The emit → upload pipeline has no driver.**
-   `scripts/upload-state-records.sh` POSTs `/tmp/state-records/{profile,procedure,document}/*.json`,
+   `scripts/upload-state-records.mts` (migrated from the retired shell script,
+   with Green-Cross `--dry-run` / fail-closed egress controls) POSTs
+   `/tmp/state-records/{profile,procedure,document}/*.json`,
    and `etzhayyim.states.enrich/enrich-one` reads a `records-dir` of `{iso3}.json`
    bodies — but **nothing in this repository writes either directory.** The
    Python original (`scripts/emit-state-records.py`) was deleted when the Clojure
@@ -128,6 +130,15 @@ nbb bin/verify-bpmn-wellformedness.cljk
 It fails on any drift in either direction: a new malformed file, a recorded
 path that no longer exists, a recorded file that has become well-formed
 (remove it from the list), or header counts that differ from the scan.
+
+## Palantir Foundry OSDK & Node 24 Verification (`osdk/`)
+
+This repository ships a deterministic Palantir Foundry OSDK (`osdk/`) and
+zero-`.sh` / zero-`.mjs` TypeScript verification suite under Node 24 + `pnpm@10.17.1`:
+
+- `pnpm run check` — runs hygiene (0 `.sh`, 0 `.mjs`, 0 `package-lock.json`, `blueprint.edn` parity), deterministic OSDK SHA-256 parity (`osdk/generate-sdk.mts`), `tsc --noEmit`, corpus CID manifest + Yataverse receipt + BPMN well-formedness verification (`scripts/verify-corpus.mts`), OSDK governed action validation (`node osdk/cli.mts validate`), and `node:test` suites (`osdk/osdk.test.mts`, `test/scripts.test.mts`).
+- `pnpm run upload:dry-run` — dry-run plan for `scripts/upload-state-records.mts` (egress off by default per `ADR-2608130100`).
+- `pnpm run pilot:dry-run` — dry-run plan for `tools/260303-adm2-pilot-codex-run.mts` (egress off by default per `ADR-2608130100`).
 
 ## Licence
 
