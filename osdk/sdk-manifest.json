@@ -1,0 +1,78 @@
+{
+  "ontologyRid": "ri.ontology.itonami.ontology.app-itonami-states",
+  "ontologyApiName": "app-itonami-states",
+  "sdkSha256": "bccf89ef54d70d95ee0237e73dd6d632cb68ba14f0b9bddfe2e966969ecdb2ad",
+  "fileCount": 17,
+  "ontologyJsonSha256": "5dd53f9a98b3e87ef6c935a16046e7569b42347953c872b3217fa5aa0ecf88b3",
+  "ontologyMetadataSha256": "2a929171a9ad98093a0e641b84530b8ce62695d6e0e9887f641b514df7d124a6",
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "5480ee44ac9a123e9a0a7a20d22a5c553d07bc57652b068b2a04f202757d1531"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "82197f35c7b9f076de16a88d35678d22a0fa2d750b2ffcba1c23c295f26032db"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "bf702f7ff3e09f7a8fa2f1ffa3217ca994b94b100dfad4e9f764af4fded3c64c"
+    },
+    {
+      "path": "sdk/ontology/actions/recordBpmnValidation.ts",
+      "sha256": "c0c27b2227b2695abe644ffc5de3cc9674e35cd60ef3bcbff66500d8547ba552"
+    },
+    {
+      "path": "sdk/ontology/actions/recordCorpusDataset.ts",
+      "sha256": "a627a610e628fb8a593c71a8ed29f67188f5e82504c79d5fb2407e1628a2f991"
+    },
+    {
+      "path": "sdk/ontology/actions/recordPilotExecutionRun.ts",
+      "sha256": "30c9ee794735311c475a92940ac18e8ce41793cb3a8a386ff7c84aad89a2484d"
+    },
+    {
+      "path": "sdk/ontology/actions/registerStateCatalog.ts",
+      "sha256": "10398c1d30f5841cf7f5934d22fc8d2d6d08ac779ec7ad9262824653c91b684a"
+    },
+    {
+      "path": "sdk/ontology/actions/verifyYataverseManifest.ts",
+      "sha256": "084fd2bef927fd549d311cff236c0426f74ae898335a82cb9e30eb830afca288"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "2d25d9d6b96374a036fcc60749abd9822863289540caf7d509d3164760f8dbb3"
+    },
+    {
+      "path": "sdk/ontology/objects/BpmnArtifactValidation.ts",
+      "sha256": "b1252f086f5ac90d6d2170e290ee09ed3ebcaabcfc6b78e1dfe0f43f425352f8"
+    },
+    {
+      "path": "sdk/ontology/objects/CorpusDataset.ts",
+      "sha256": "c97b58a7b6b6e8a3e9337e224e944e2966486f77afaaf4bb76f980bcb07fc70d"
+    },
+    {
+      "path": "sdk/ontology/objects/PilotExecutionRun.ts",
+      "sha256": "11ef20f1cda02fe47d513b2793be99182be7281c88c461b45467bebfd1adbc26"
+    },
+    {
+      "path": "sdk/ontology/objects/StateRegistryCatalog.ts",
+      "sha256": "f0e936064a88cd80d004ce60f2d9d863f9c0ad71792e6b856c96835032585478"
+    },
+    {
+      "path": "sdk/ontology/objects/YataverseManifest.ts",
+      "sha256": "fd9df0676f4b8f900657f8671dbf11918c731dce78ff0b40fe8d7aa0e084e8e3"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}

@@ -121,7 +121,7 @@ not exist in this repository. The same stale prefix is baked into `bpmnRef` on
 every procedure. It is a string literal in `clj/src/etzhayyim/states/emit_records.kotoba`.
 
 **There is no driver.** `emit-country` is pure — it returns the bodies, it does
-not write them. `scripts/upload-state-records.sh` expects
+not write them. `scripts/upload-state-records.mts` expects
 `/tmp/state-records/{profile,procedure,document}/*.json`, and
 `etzhayyim.states.enrich/enrich-one` expects a `records-dir` of `{iso3}.json`
 bodies. **Nothing in this repository writes either.** The Python original
@@ -308,11 +308,12 @@ regenerated one.
 
 ## §6 — Publishing (needs credentials this repo does not carry)
 
-`scripts/upload-state-records.sh` POSTs record bodies to
+`scripts/upload-state-records.mts` POSTs record bodies to
 `https://atproto.etzhayyim.com/xrpc/com.atproto.repo.putRecord`, minting a
 bearer token per request with `etzhayyim agent-token --lxm
-com.atproto.repo.putRecord`. It needs the `etzhayyim` CLI, a PDS credential,
-and an input directory.
+com.atproto.repo.putRecord`. Egress is fail-closed by default (`ADR-2608130100`):
+run `pnpm run upload:dry-run` for offline plan validation, or pass `--allow-egress`
+with an authorized credential card (`ADR-0093`) and input directory.
 
 **You cannot run it from this repository today**, because of §3: nothing here
 produces `/tmp/state-records`. Write the emit driver first. The script itself
@@ -336,9 +337,11 @@ failures.
   (`gen-municipality-ndjson.py`, `gen-seed-ndjson.py`, `gen-lea-stubs.py`,
   `evaluate_implementation_coverage.py`, the two ADM2 selectors). Several use
   `urllib.request` and reach the network. They were not run here.
-- **`tools/260303-adm2-pilot-codex-run.sh`** shells out to an external `codex`
-  CLI with `MODEL=gpt-5.3-spark` and reads `tmp/260303-adm2-pilot-10-targets.jsonl`,
-  which is not in the tree.
+- **`tools/260303-adm2-pilot-codex-run.mts`** (migrated to typed TypeScript
+  under Node 24) plans or runs ADM2 pilot blueprints with `MODEL=gpt-5.3-spark`
+  against `tmp/260303-adm2-pilot-10-targets.jsonl` (which is not in the tree).
+  Egress is off by default (`ADR-2608130100`); run `pnpm run pilot:dry-run` for
+  offline plan verification.
 
 ## Suggested next change
 

@@ -1,0 +1,2261 @@
+{
+  "interfaceTypes": {},
+  "sharedPropertyTypes": {},
+  "objectTypes": {
+    "StateRegistryCatalog": {
+      "objectType": {
+        "apiName": "StateRegistryCatalog",
+        "description": "Canonical blueprint.edn registry catalog entry and census snapshot for cloud-itonami/app-itonami-states (ISIC Rev.5 6390, :government/organisation-corpus).",
+        "displayName": "State Registry Catalog",
+        "pluralDisplayName": "",
+        "primaryKey": "catalogId",
+        "titleProperty": "name",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "catalogId": {
+            "displayName": "CatalogId",
+            "rid": "ri.StateRegistryCatalog.catalogId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "blueprintId": {
+            "displayName": "BlueprintId",
+            "rid": "ri.StateRegistryCatalog.blueprintId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "name": {
+            "displayName": "Name",
+            "rid": "ri.StateRegistryCatalog.name",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "isicRev5": {
+            "displayName": "IsicRev5",
+            "rid": "ri.StateRegistryCatalog.isicRev5",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "domain": {
+            "displayName": "Domain",
+            "rid": "ri.StateRegistryCatalog.domain",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "executionPlane": {
+            "displayName": "ExecutionPlane",
+            "rid": "ri.StateRegistryCatalog.executionPlane",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "countryDirCount": {
+            "displayName": "CountryDirCount",
+            "rid": "ri.StateRegistryCatalog.countryDirCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "appviewDirCount": {
+            "displayName": "AppviewDirCount",
+            "rid": "ri.StateRegistryCatalog.appviewDirCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "ndjsonFileCount": {
+            "displayName": "NdjsonFileCount",
+            "rid": "ri.StateRegistryCatalog.ndjsonFileCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "bpmnFileCount": {
+            "displayName": "BpmnFileCount",
+            "rid": "ri.StateRegistryCatalog.bpmnFileCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "zeroShellAndMjsVerified": {
+            "displayName": "ZeroShellAndMjsVerified",
+            "rid": "ri.StateRegistryCatalog.zeroShellAndMjsVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.StateRegistryCatalog.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.StateRegistryCatalog.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.StateRegistryCatalog.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.StateRegistryCatalog.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.StateRegistryCatalog.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "verifiedAt": {
+            "displayName": "VerifiedAt",
+            "rid": "ri.StateRegistryCatalog.verifiedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.StateRegistryCatalog",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.StateRegistryCatalog.catalog-manifests.YataverseManifest",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "manifests",
+          "displayName": "Manifests",
+          "objectTypeApiName": "YataverseManifest"
+        },
+        {
+          "linkTypeRid": "ri.StateRegistryCatalog.catalog-bpmn-validations.BpmnArtifactValidation",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "bpmnValidations",
+          "displayName": "BpmnValidations",
+          "objectTypeApiName": "BpmnArtifactValidation"
+        },
+        {
+          "linkTypeRid": "ri.StateRegistryCatalog.catalog-pilot-runs.PilotExecutionRun",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "pilotRuns",
+          "displayName": "PilotRuns",
+          "objectTypeApiName": "PilotExecutionRun"
+        }
+      ]
+    },
+    "YataverseManifest": {
+      "objectType": {
+        "apiName": "YataverseManifest",
+        "description": "Content-addressed CIDv1 raw/sha2-256 manifest (storage/cid-manifest.edn) and Ed25519 Yataverse put receipts (storage/yataverse-receipts/) for the government-organisation NDJSON corpus.",
+        "displayName": "Yataverse Manifest",
+        "pluralDisplayName": "",
+        "primaryKey": "manifestId",
+        "titleProperty": "manifestSha256",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "manifestId": {
+            "displayName": "ManifestId",
+            "rid": "ri.YataverseManifest.manifestId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "catalogId": {
+            "displayName": "CatalogId",
+            "rid": "ri.YataverseManifest.catalogId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "fixedVectorCid": {
+            "displayName": "FixedVectorCid",
+            "rid": "ri.YataverseManifest.fixedVectorCid",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "fileCount": {
+            "displayName": "FileCount",
+            "rid": "ri.YataverseManifest.fileCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "ndjsonFileCount": {
+            "displayName": "NdjsonFileCount",
+            "rid": "ri.YataverseManifest.ndjsonFileCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "totalBytes": {
+            "displayName": "TotalBytes",
+            "rid": "ri.YataverseManifest.totalBytes",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "long"
+            },
+            "typeClasses": []
+          },
+          "totalRows": {
+            "displayName": "TotalRows",
+            "rid": "ri.YataverseManifest.totalRows",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "receiptCount": {
+            "displayName": "ReceiptCount",
+            "rid": "ri.YataverseManifest.receiptCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "verifiedReceiptCount": {
+            "displayName": "VerifiedReceiptCount",
+            "rid": "ri.YataverseManifest.verifiedReceiptCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "manifestSha256": {
+            "displayName": "ManifestSha256",
+            "rid": "ri.YataverseManifest.manifestSha256",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.YataverseManifest.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.YataverseManifest.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.YataverseManifest.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.YataverseManifest.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.YataverseManifest.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "verifiedAt": {
+            "displayName": "VerifiedAt",
+            "rid": "ri.YataverseManifest.verifiedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.YataverseManifest",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.StateRegistryCatalog.catalog-manifests.YataverseManifest",
+          "status": "ACTIVE",
+          "apiName": "catalog",
+          "displayName": "Catalog",
+          "objectTypeApiName": "StateRegistryCatalog",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "catalogId"
+        },
+        {
+          "linkTypeRid": "ri.YataverseManifest.manifest-datasets.CorpusDataset",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "datasets",
+          "displayName": "Datasets",
+          "objectTypeApiName": "CorpusDataset"
+        }
+      ]
+    },
+    "CorpusDataset": {
+      "objectType": {
+        "apiName": "CorpusDataset",
+        "description": "Individual government-organisation NDJSON or static-profile-data artifact anchored by CIDv1 and Yataverse receipt verification.",
+        "displayName": "Corpus Dataset",
+        "pluralDisplayName": "",
+        "primaryKey": "datasetId",
+        "titleProperty": "relativePath",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "datasetId": {
+            "displayName": "DatasetId",
+            "rid": "ri.CorpusDataset.datasetId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "manifestId": {
+            "displayName": "ManifestId",
+            "rid": "ri.CorpusDataset.manifestId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "countryIso": {
+            "displayName": "CountryIso",
+            "rid": "ri.CorpusDataset.countryIso",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "kind": {
+            "displayName": "Kind",
+            "rid": "ri.CorpusDataset.kind",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "relativePath": {
+            "displayName": "RelativePath",
+            "rid": "ri.CorpusDataset.relativePath",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "byteCount": {
+            "displayName": "ByteCount",
+            "rid": "ri.CorpusDataset.byteCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "long"
+            },
+            "typeClasses": []
+          },
+          "rowCount": {
+            "displayName": "RowCount",
+            "rid": "ri.CorpusDataset.rowCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "sha256": {
+            "displayName": "Sha256",
+            "rid": "ri.CorpusDataset.sha256",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "cid": {
+            "displayName": "Cid",
+            "rid": "ri.CorpusDataset.cid",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "receiptVerified": {
+            "displayName": "ReceiptVerified",
+            "rid": "ri.CorpusDataset.receiptVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.CorpusDataset.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.CorpusDataset.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.CorpusDataset.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.CorpusDataset.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.CorpusDataset.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "recordedAt": {
+            "displayName": "RecordedAt",
+            "rid": "ri.CorpusDataset.recordedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.CorpusDataset",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.YataverseManifest.manifest-datasets.CorpusDataset",
+          "status": "ACTIVE",
+          "apiName": "manifest",
+          "displayName": "Manifest",
+          "objectTypeApiName": "YataverseManifest",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "manifestId"
+        }
+      ]
+    },
+    "BpmnArtifactValidation": {
+      "objectType": {
+        "apiName": "BpmnArtifactValidation",
+        "description": "Well-formed XML census verification gate over data/gov/**/*.bpmn against storage/bpmn-wellformedness.edn with zero drift tolerance.",
+        "displayName": "BPMN Artifact Validation",
+        "pluralDisplayName": "",
+        "primaryKey": "validationId",
+        "titleProperty": "censusSha256",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "validationId": {
+            "displayName": "ValidationId",
+            "rid": "ri.BpmnArtifactValidation.validationId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "catalogId": {
+            "displayName": "CatalogId",
+            "rid": "ri.BpmnArtifactValidation.catalogId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "tool": {
+            "displayName": "Tool",
+            "rid": "ri.BpmnArtifactValidation.tool",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "fileCount": {
+            "displayName": "FileCount",
+            "rid": "ri.BpmnArtifactValidation.fileCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "wellFormedCount": {
+            "displayName": "WellFormedCount",
+            "rid": "ri.BpmnArtifactValidation.wellFormedCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "malformedCount": {
+            "displayName": "MalformedCount",
+            "rid": "ri.BpmnArtifactValidation.malformedCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "driftCount": {
+            "displayName": "DriftCount",
+            "rid": "ri.BpmnArtifactValidation.driftCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "censusSha256": {
+            "displayName": "CensusSha256",
+            "rid": "ri.BpmnArtifactValidation.censusSha256",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.BpmnArtifactValidation.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.BpmnArtifactValidation.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.BpmnArtifactValidation.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.BpmnArtifactValidation.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.BpmnArtifactValidation.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validatedAt": {
+            "displayName": "ValidatedAt",
+            "rid": "ri.BpmnArtifactValidation.validatedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.BpmnArtifactValidation",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.StateRegistryCatalog.catalog-bpmn-validations.BpmnArtifactValidation",
+          "status": "ACTIVE",
+          "apiName": "catalog",
+          "displayName": "Catalog",
+          "objectTypeApiName": "StateRegistryCatalog",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "catalogId"
+        }
+      ]
+    },
+    "PilotExecutionRun": {
+      "objectType": {
+        "apiName": "PilotExecutionRun",
+        "description": "Governed execution or dry-run receipt for ADM2 pilot orchestration (tools/260303-adm2-pilot-codex-run.mts) or state record upload (scripts/upload-state-records.mts) under ADR-2608130100 and ADR-0093.",
+        "displayName": "Pilot Execution Run",
+        "pluralDisplayName": "",
+        "primaryKey": "runId",
+        "titleProperty": "scriptKind",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "runId": {
+            "displayName": "RunId",
+            "rid": "ri.PilotExecutionRun.runId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "catalogId": {
+            "displayName": "CatalogId",
+            "rid": "ri.PilotExecutionRun.catalogId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "scriptKind": {
+            "displayName": "ScriptKind",
+            "rid": "ri.PilotExecutionRun.scriptKind",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "model": {
+            "displayName": "Model",
+            "rid": "ri.PilotExecutionRun.model",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "parallelWorkers": {
+            "displayName": "ParallelWorkers",
+            "rid": "ri.PilotExecutionRun.parallelWorkers",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "targetCount": {
+            "displayName": "TargetCount",
+            "rid": "ri.PilotExecutionRun.targetCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "plannedCount": {
+            "displayName": "PlannedCount",
+            "rid": "ri.PilotExecutionRun.plannedCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "succeededCount": {
+            "displayName": "SucceededCount",
+            "rid": "ri.PilotExecutionRun.succeededCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "failedCount": {
+            "displayName": "FailedCount",
+            "rid": "ri.PilotExecutionRun.failedCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "dryRunOnly": {
+            "displayName": "DryRunOnly",
+            "rid": "ri.PilotExecutionRun.dryRunOnly",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.PilotExecutionRun.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.PilotExecutionRun.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.PilotExecutionRun.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.PilotExecutionRun.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.PilotExecutionRun.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "executedAt": {
+            "displayName": "ExecutedAt",
+            "rid": "ri.PilotExecutionRun.executedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.PilotExecutionRun",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.StateRegistryCatalog.catalog-pilot-runs.PilotExecutionRun",
+          "status": "ACTIVE",
+          "apiName": "catalog",
+          "displayName": "Catalog",
+          "objectTypeApiName": "StateRegistryCatalog",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "catalogId"
+        }
+      ]
+    }
+  },
+  "queryTypes": {},
+  "actionTypes": {
+    "register-state-catalog": {
+      "rid": "ri.action.register-state-catalog",
+      "apiName": "register-state-catalog",
+      "displayName": "Register State Registry Catalog",
+      "description": "Validate blueprint.edn parity, zero-.sh/.mjs hygiene, and corpus directory census via VALIDATE_ONLY -> VALIDATE_AND_EXECUTE.",
+      "parameters": {
+        "catalogId": {
+          "displayName": "CatalogId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "blueprintId": {
+          "displayName": "BlueprintId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "name": {
+          "displayName": "Name",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "isicRev5": {
+          "displayName": "IsicRev5",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "domain": {
+          "displayName": "Domain",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "executionPlane": {
+          "displayName": "ExecutionPlane",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "awai-vm-linux",
+                    "value": "awai-vm-linux"
+                  },
+                  {
+                    "displayName": "local-node24",
+                    "value": "local-node24"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "countryDirCount": {
+          "displayName": "CountryDirCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "appviewDirCount": {
+          "displayName": "AppviewDirCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "ndjsonFileCount": {
+          "displayName": "NdjsonFileCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "bpmnFileCount": {
+          "displayName": "BpmnFileCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "zeroShellAndMjsVerified": {
+          "displayName": "ZeroShellAndMjsVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "verifiedAt": {
+          "displayName": "VerifiedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "StateRegistryCatalog"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "verify-yataverse-manifest": {
+      "rid": "ri.action.verify-yataverse-manifest",
+      "apiName": "verify-yataverse-manifest",
+      "displayName": "Verify Yataverse Manifest",
+      "description": "Record verified storage/cid-manifest.edn totals, fixed CIDv1 vector parity, and Ed25519 Yataverse receipt parity.",
+      "parameters": {
+        "manifestId": {
+          "displayName": "ManifestId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "catalogId": {
+          "displayName": "CatalogId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "fixedVectorCid": {
+          "displayName": "FixedVectorCid",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "fileCount": {
+          "displayName": "FileCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "ndjsonFileCount": {
+          "displayName": "NdjsonFileCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "totalBytes": {
+          "displayName": "TotalBytes",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "long"
+          },
+          "typeClasses": []
+        },
+        "totalRows": {
+          "displayName": "TotalRows",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "receiptCount": {
+          "displayName": "ReceiptCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "verifiedReceiptCount": {
+          "displayName": "VerifiedReceiptCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "manifestSha256": {
+          "displayName": "ManifestSha256",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "verifiedAt": {
+          "displayName": "VerifiedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "YataverseManifest"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "record-corpus-dataset": {
+      "rid": "ri.action.record-corpus-dataset",
+      "apiName": "record-corpus-dataset",
+      "displayName": "Record Corpus Dataset",
+      "description": "Record one CID-addressed government-organisation NDJSON or static profile dataset anchored to a verified YataverseManifest.",
+      "parameters": {
+        "datasetId": {
+          "displayName": "DatasetId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "manifestId": {
+          "displayName": "ManifestId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "countryIso": {
+          "displayName": "CountryIso",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "kind": {
+          "displayName": "Kind",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "contract",
+                    "value": "contract"
+                  },
+                  {
+                    "displayName": "district",
+                    "value": "district"
+                  },
+                  {
+                    "displayName": "lea",
+                    "value": "lea"
+                  },
+                  {
+                    "displayName": "ministry",
+                    "value": "ministry"
+                  },
+                  {
+                    "displayName": "municipality",
+                    "value": "municipality"
+                  },
+                  {
+                    "displayName": "office",
+                    "value": "office"
+                  },
+                  {
+                    "displayName": "static-profile-data",
+                    "value": "static-profile-data"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "relativePath": {
+          "displayName": "RelativePath",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "byteCount": {
+          "displayName": "ByteCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "long"
+          },
+          "typeClasses": []
+        },
+        "rowCount": {
+          "displayName": "RowCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "sha256": {
+          "displayName": "Sha256",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "cid": {
+          "displayName": "Cid",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "receiptVerified": {
+          "displayName": "ReceiptVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "recordedAt": {
+          "displayName": "RecordedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "CorpusDataset"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "record-bpmn-validation": {
+      "rid": "ri.action.record-bpmn-validation",
+      "apiName": "record-bpmn-validation",
+      "displayName": "Record BPMN Artifact Validation",
+      "description": "Record zero-drift BPMN XML well-formedness census verification against storage/bpmn-wellformedness.edn.",
+      "parameters": {
+        "validationId": {
+          "displayName": "ValidationId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "catalogId": {
+          "displayName": "CatalogId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "tool": {
+          "displayName": "Tool",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "xmllint",
+                    "value": "xmllint"
+                  },
+                  {
+                    "displayName": "python3-xml-etree",
+                    "value": "python3-xml-etree"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "fileCount": {
+          "displayName": "FileCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "wellFormedCount": {
+          "displayName": "WellFormedCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "malformedCount": {
+          "displayName": "MalformedCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "driftCount": {
+          "displayName": "DriftCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "censusSha256": {
+          "displayName": "CensusSha256",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validatedAt": {
+          "displayName": "ValidatedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "BpmnArtifactValidation"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "record-pilot-execution-run": {
+      "rid": "ri.action.record-pilot-execution-run",
+      "apiName": "record-pilot-execution-run",
+      "displayName": "Record Pilot Execution Run",
+      "description": "Record a fail-closed ADM2 pilot or record-upload governance receipt with Green-Cross egress off by default.",
+      "parameters": {
+        "runId": {
+          "displayName": "RunId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "catalogId": {
+          "displayName": "CatalogId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "scriptKind": {
+          "displayName": "ScriptKind",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "adm2-pilot-codex-run",
+                    "value": "adm2-pilot-codex-run"
+                  },
+                  {
+                    "displayName": "upload-state-records",
+                    "value": "upload-state-records"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "model": {
+          "displayName": "Model",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "parallelWorkers": {
+          "displayName": "ParallelWorkers",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "targetCount": {
+          "displayName": "TargetCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "plannedCount": {
+          "displayName": "PlannedCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "succeededCount": {
+          "displayName": "SucceededCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "failedCount": {
+          "displayName": "FailedCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "dryRunOnly": {
+          "displayName": "DryRunOnly",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "executedAt": {
+          "displayName": "ExecutedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "PilotExecutionRun"
+        }
+      ],
+      "status": "ACTIVE"
+    }
+  },
+  "actionTypesFullMetadata": {},
+  "ontology": {
+    "apiName": "app-itonami-states",
+    "rid": "ri.ontology.itonami.ontology.app-itonami-states",
+    "displayName": "Itonami States Government Organisation Corpus Ontology",
+    "description": "Palantir Foundry OSDK ontology for cloud-itonami/app-itonami-states: sovereign-state government organisation corpus (ISIC Rev.5 6390), Yataverse CIDv1 raw-block manifest & Ed25519 receipts, BPMN XML well-formedness census gate, and Green-Cross governed ADM2 pilot execution receipts."
+  },
+  "valueTypes": {}
+}
