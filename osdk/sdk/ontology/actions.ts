@@ -1,5 +1,6 @@
-export { recordBpmnValidation } from './actions/recordBpmnValidation.js';
-export { recordCorpusDataset } from './actions/recordCorpusDataset.js';
-export { recordPilotExecutionRun } from './actions/recordPilotExecutionRun.js';
-export { registerStateCatalog } from './actions/registerStateCatalog.js';
-export { verifyYataverseManifest } from './actions/verifyYataverseManifest.js';
+export { executeCorpusIngestionRun } from './actions/executeCorpusIngestionRun.js';
+export { generateBpmnProcessDefinition } from './actions/generateBpmnProcessDefinition.js';
+export { ingestGovernmentOrgRecord } from './actions/ingestGovernmentOrgRecord.js';
+export { registerStateCatalogEntry } from './actions/registerStateCatalogEntry.js';
+export { syncCountryAppviewProfile } from './actions/syncCountryAppviewProfile.js';
+export { updateAdm2CoverageMetrics } from './actions/updateAdm2CoverageMetrics.js';

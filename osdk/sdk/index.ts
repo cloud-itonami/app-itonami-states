@@ -1,21 +1,25 @@
 export {
-  recordBpmnValidation,
-  recordCorpusDataset,
-  recordPilotExecutionRun,
-  registerStateCatalog,
-  verifyYataverseManifest,
+  executeCorpusIngestionRun,
+  generateBpmnProcessDefinition,
+  ingestGovernmentOrgRecord,
+  registerStateCatalogEntry,
+  syncCountryAppviewProfile,
+  updateAdm2CoverageMetrics,
 } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
-export {} from './ontology/interfaces.js';
+export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  BpmnArtifactValidation,
-  CorpusDataset,
-  PilotExecutionRun,
+  Adm2CoveragePlan,
+  BpmnProcessDefinition,
+  CorpusIngestionRun,
+  CountryAppviewProfile,
+  RepositoryAnchor,
+  GovernmentOrgRecord,
+  SekaiShushuDomain,
   StateRegistryCatalog,
-  YataverseManifest,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
