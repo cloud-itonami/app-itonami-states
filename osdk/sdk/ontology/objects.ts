@@ -1,5 +1,8 @@
-export { BpmnArtifactValidation } from './objects/BpmnArtifactValidation.js';
-export { CorpusDataset } from './objects/CorpusDataset.js';
-export { PilotExecutionRun } from './objects/PilotExecutionRun.js';
+export { Adm2CoveragePlan } from './objects/Adm2CoveragePlan.js';
+export { BpmnProcessDefinition } from './objects/BpmnProcessDefinition.js';
+export { CorpusIngestionRun } from './objects/CorpusIngestionRun.js';
+export { CountryAppviewProfile } from './objects/CountryAppviewProfile.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { GovernmentOrgRecord } from './objects/GovernmentOrgRecord.js';
+export { SekaiShushuDomain } from './objects/SekaiShushuDomain.js';
 export { StateRegistryCatalog } from './objects/StateRegistryCatalog.js';
-export { YataverseManifest } from './objects/YataverseManifest.js';

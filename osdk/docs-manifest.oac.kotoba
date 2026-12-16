@@ -1,0 +1,180 @@
+; Markdown Documentation OaC Manifest for cloud-itonami/app-itonami-states
+; Metadata + SHA-256 index only (full-text-held: false, ADR-0093 safe).
+
+(ontology cloud.itonami.itonamistatesontology.docs
+  (:version 1)
+  (:schema-version "kotoba/oac/v1")
+  (:authority "cloud-itonami/app-itonami-states")
+  (:imports ["lang/ontology-as-code.kotoba" "west-manifest/docs/process-cycle/ontology/oac/governance-core.kotoba"])
+  (:md-count 28)
+  (:full-text-held false)
+
+  (instance :gov/DocumentationArtifact :md/doc-1
+    (:md/path "260303-adm2-coverage-improvement-plan.md")
+    (:md/role :doc)
+    (:md/bytes 3139)
+    (:md/sha256 "2088510e9a174ec59ed92f84e90118f130aecd1e47c44256bf7f4acc633aa3bd"))
+
+  (instance :gov/DocumentationArtifact :md/doc-2
+    (:md/path "AGENTS.md")
+    (:md/role :doc)
+    (:md/bytes 56739)
+    (:md/sha256 "1581e092ac0b44f5c67ff033ec7aa72def6de0e1d6580266c96e958c78be306d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-3
+    (:md/path "COUNTRY_COMPONENT_EXPANSION_PLAN.md")
+    (:md/role :doc)
+    (:md/bytes 4063)
+    (:md/sha256 "d18998f9e6366b488514e767465f9befd6e267e9e6993afc0814647828142b43"))
+
+  (instance :gov/DocumentationArtifact :md/doc-4
+    (:md/path "README.md")
+    (:md/role :readme)
+    (:md/bytes 7533)
+    (:md/sha256 "180c6dc731abee266a7054c419972faff13ab7b7cd29bdc6e715302aef232744"))
+
+  (instance :gov/DocumentationArtifact :md/doc-5
+    (:md/path "clj/README.md")
+    (:md/role :readme)
+    (:md/bytes 2749)
+    (:md/sha256 "7aecde0ac9a691ee867a595be73c3fe20a24aab9cd8e2bb64f5bbb060352d25f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-6
+    (:md/path "docs/operator-quickstart.md")
+    (:md/role :doc)
+    (:md/bytes 13584)
+    (:md/sha256 "3f840932ef64c6339d7e655813f91a1d9b3977d35e7cedb3c7117efcacf0a156"))
+
+  (instance :gov/DocumentationArtifact :md/doc-7
+    (:md/path "reports/260303-adm2-batch50-grpc-check.md")
+    (:md/role :doc)
+    (:md/bytes 11169)
+    (:md/sha256 "fbf4609ac909df4b143dcd20b00cc4a8ce4fa8ba98574b30dc6a0234ee3d5d5f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-8
+    (:md/path "reports/260303-adm2-canary-grpc-check.md")
+    (:md/role :doc)
+    (:md/bytes 2397)
+    (:md/sha256 "94b0eed44d6c0f544552c9d4a9da45c558252887d5256ea6c3a7f7c6d4d1f8e1"))
+
+  (instance :gov/DocumentationArtifact :md/doc-9
+    (:md/path "reports/260303-adm2-coverage-report.md")
+    (:md/role :doc)
+    (:md/bytes 793)
+    (:md/sha256 "9ce83b08c3cccb84d959f2c7212347c19b0a2881d1c31abdbb267fb2c5527056"))
+
+  (instance :gov/DocumentationArtifact :md/doc-10
+    (:md/path "reports/260303-adm2-pilot-10-report.md")
+    (:md/role :doc)
+    (:md/bytes 2209)
+    (:md/sha256 "8866157d53d26083b9c9d82a53baee34ddb2571125776cb2517961344e1fb873"))
+
+  (instance :gov/DocumentationArtifact :md/doc-11
+    (:md/path "reports/260303-adm2-pilot-codex-output/--.md")
+    (:md/role :doc)
+    (:md/bytes 0)
+    (:md/sha256 "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"))
+
+  (instance :gov/DocumentationArtifact :md/doc-12
+    (:md/path "reports/260303-adm2-pilot-codex-output/1-BRA-org-gov-bra-dst-83675112-alta-floresta-d-oeste.md")
+    (:md/role :doc)
+    (:md/bytes 2095)
+    (:md/sha256 "f162fc872e3b4c14e51cf50252718011e73837689e51f83d5e1f650fa1864270"))
+
+  (instance :gov/DocumentationArtifact :md/doc-13
+    (:md/path "reports/260303-adm2-pilot-codex-output/10-THA-org-gov-tha-dst-15016953-akat-amnuai.md")
+    (:md/role :doc)
+    (:md/bytes 2352)
+    (:md/sha256 "9fb8954b962d8ede0c40db1f3b080ad2ab8837bb31393acf53c808e4e510c78c"))
+
+  (instance :gov/DocumentationArtifact :md/doc-14
+    (:md/path "reports/260303-adm2-pilot-codex-output/2-ROU-org-gov-rou-dst-36487680-nasturelu.md")
+    (:md/role :doc)
+    (:md/bytes 2085)
+    (:md/sha256 "8b6c3c40aaa85cc9d1d00f6b1098e2b8f8f77d65ff5b8e5278ba1e36b66f5203"))
+
+  (instance :gov/DocumentationArtifact :md/doc-15
+    (:md/path "reports/260303-adm2-pilot-codex-output/3-USA-org-gov-usa-dst-53498623-highland.md")
+    (:md/role :doc)
+    (:md/bytes 1786)
+    (:md/sha256 "acddf3f08ff7e817650af9fa4c0c754010823872fdd6738c0ed8d0698fd94e3f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-16
+    (:md/path "reports/260303-adm2-pilot-codex-output/4-MEX-org-gov-mex-dst-30092771-jesus-maria.md")
+    (:md/role :doc)
+    (:md/bytes 2692)
+    (:md/sha256 "cf5c328596e88b2f42c9521c08f1e61ee78781358818271506f0f976fa773f4d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-17
+    (:md/path "reports/260303-adm2-pilot-codex-output/5-CHN-org-gov-chn-dst-68901730-mohexian.md")
+    (:md/role :doc)
+    (:md/bytes 2427)
+    (:md/sha256 "debe400128303115e841ca7c6d180125f92c51d64eecf8b7c742509e62b0161d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-18
+    (:md/path "reports/260303-adm2-pilot-codex-output/6-RUS-org-gov-rus-dst-50899621-kosh-agachsky-rayon.md")
+    (:md/role :doc)
+    (:md/bytes 2855)
+    (:md/sha256 "e54ed0684df70a2c28a13b0e37e6ab7486d1dc589c125e755684dfb5a369deb7"))
+
+  (instance :gov/DocumentationArtifact :md/doc-19
+    (:md/path "reports/260303-adm2-pilot-codex-output/7-JPN-org-gov-jpn-dst-37401071-ine.md")
+    (:md/role :doc)
+    (:md/bytes 2306)
+    (:md/sha256 "945f9446fe2e1d38e7f90d00fe14bfe186e1eb73d7478d4340b9900e880f275b"))
+
+  (instance :gov/DocumentationArtifact :md/doc-20
+    (:md/path "reports/260303-adm2-pilot-codex-output/8-COL-org-gov-col-dst-88124839-san-rafael.md")
+    (:md/role :doc)
+    (:md/bytes 1836)
+    (:md/sha256 "a449f9af15040ceab3764b098ce30a635983827007f2242627abd4fa04186a96"))
+
+  (instance :gov/DocumentationArtifact :md/doc-21
+    (:md/path "reports/260303-adm2-pilot-codex-output/9-TUR-org-gov-tur-dst-54282957-elbeyli.md")
+    (:md/role :doc)
+    (:md/bytes 2380)
+    (:md/sha256 "ab89dfcf34dcb80b503ebfa7bbeb5659ddec27519ee6d6000d02184c5a3d3b4f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-22
+    (:md/path "reports/260303-adm2-pop80-coverage-report.md")
+    (:md/role :doc)
+    (:md/bytes 3176)
+    (:md/sha256 "752e4895ed9a734f9e4b66df02d11132d8092bd9f6c55da98aedcfba72e0fb3b"))
+
+  (instance :gov/DocumentationArtifact :md/doc-23
+    (:md/path "reports/260303-adm2-unit80-coverage-report.md")
+    (:md/role :doc)
+    (:md/bytes 3519)
+    (:md/sha256 "e8990825d2261a3eaccde481c018507f763856f82deaa3de47e94d7cb4e2d839"))
+
+  (instance :gov/DocumentationArtifact :md/doc-24
+    (:md/path "reports/260304-adm2-multi-agent-batch-50-report.md")
+    (:md/role :doc)
+    (:md/bytes 535)
+    (:md/sha256 "d244cc6378eb080bc2e2f2a9009b14721ea831e701593dd956857517f6dce033"))
+
+  (instance :gov/DocumentationArtifact :md/doc-25
+    (:md/path "reports/260304-adm2-multi-agent-pilot-5-report.md")
+    (:md/role :doc)
+    (:md/bytes 1327)
+    (:md/sha256 "dc601d811f640d7bcb96c7f90666a2c7779ee244b3717a0547813482d88cd690"))
+
+  (instance :gov/DocumentationArtifact :md/doc-26
+    (:md/path "reports/260304-connect-calltool-audit.md")
+    (:md/role :doc)
+    (:md/bytes 40)
+    (:md/sha256 "c736152d1e4e246ecdd094b035b8214546bf44b9228bb572b3021a25a84ae132"))
+
+  (instance :gov/DocumentationArtifact :md/doc-27
+    (:md/path "reports/260311-implementation-coverage-audit.md")
+    (:md/role :doc)
+    (:md/bytes 3158)
+    (:md/sha256 "a33f13fcc6f56ea9f4647d4d784766ae1bb1024ebfe04f800a8d6f4e4e048a43"))
+
+  (instance :gov/DocumentationArtifact :md/doc-28
+    (:md/path "reports/260327-jpn-public-fund-flow-ops.md")
+    (:md/role :doc)
+    (:md/bytes 2896)
+    (:md/sha256 "2e5b63e99e809a47c8c57ba444ce32d3ef59ef08142057988173488c5e3b0fa7"))
+
+)

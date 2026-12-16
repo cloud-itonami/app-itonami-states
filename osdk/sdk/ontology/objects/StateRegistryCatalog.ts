@@ -1,9 +1,10 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { YataverseManifest } from './YataverseManifest.js';
-import type { BpmnArtifactValidation } from './BpmnArtifactValidation.js';
-import type { PilotExecutionRun } from './PilotExecutionRun.js';
+import type { GovernmentOrgRecord } from './GovernmentOrgRecord.js';
+import type { CountryAppviewProfile } from './CountryAppviewProfile.js';
+import type { RepositoryAnchor } from './RepositoryAnchor.js';
+import type { SekaiShushuDomain } from './SekaiShushuDomain.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -19,37 +20,30 @@ import type {
 
 export namespace StateRegistryCatalog {
   export type PropertyKeys =
-    | 'appviewDirCount'
     | 'blueprintId'
-    | 'bpmnFileCount'
+    | 'canonicalTargetId'
     | 'catalogId'
-    | 'countryDirCount'
-    | 'domain'
-    | 'dryRunVerified'
+    | 'catalogName'
+    | 'createdAt'
+    | 'domainKey'
     | 'egressPermitted'
     | 'executionMode'
-    | 'executionPlane'
-    | 'isicRev5'
-    | 'name'
-    | 'ndjsonFileCount'
-    | 'status'
-    | 'validationDigest'
-    | 'verifiedAt'
-    | 'zeroShellAndMjsVerified';
+    | 'governanceStatus'
+    | 'isicRev5Code'
+    | 'lastUpdated'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'updatedAt'
+    | 'validationDigest';
 
   export interface Links {
-    readonly bpmnValidations: BpmnArtifactValidation.ObjectSet;
-    readonly manifests: YataverseManifest.ObjectSet;
-    readonly pilotRuns: PilotExecutionRun.ObjectSet;
+    readonly appviewProfiles: CountryAppviewProfile.ObjectSet;
+    readonly canonicalDomain: $SingleLinkAccessor<SekaiShushuDomain>;
+    readonly orgRecords: GovernmentOrgRecord.ObjectSet;
+    readonly repositoryAnchor: $SingleLinkAccessor<RepositoryAnchor>;
   }
 
   export interface Props {
-    /**
-     *   property status: active
-     *
-     *   display name: 'AppviewDirCount'
-     */
-    readonly appviewDirCount: $PropType['integer'] | undefined;
     /**
      *   property status: active
      *
@@ -59,9 +53,9 @@ export namespace StateRegistryCatalog {
     /**
      *   property status: active
      *
-     *   display name: 'BpmnFileCount'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly bpmnFileCount: $PropType['integer'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -71,21 +65,21 @@ export namespace StateRegistryCatalog {
     /**
      *   property status: active
      *
-     *   display name: 'CountryDirCount'
+     *   display name: 'CatalogName'
      */
-    readonly countryDirCount: $PropType['integer'] | undefined;
+    readonly catalogName: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'Domain'
+     *   display name: 'CreatedAt'
      */
-    readonly domain: $PropType['string'] | undefined;
+    readonly createdAt: $PropType['timestamp'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'DryRunVerified'
+     *   display name: 'DomainKey'
      */
-    readonly dryRunVerified: $PropType['boolean'] | undefined;
+    readonly domainKey: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -101,51 +95,45 @@ export namespace StateRegistryCatalog {
     /**
      *   property status: active
      *
-     *   display name: 'ExecutionPlane'
+     *   display name: 'GovernanceStatus'
      */
-    readonly executionPlane: $PropType['string'] | undefined;
+    readonly governanceStatus: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'IsicRev5'
+     *   display name: 'IsicRev5Code'
      */
-    readonly isicRev5: $PropType['string'] | undefined;
+    readonly isicRev5Code: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'Name'
+     *   display name: 'LastUpdated'
      */
-    readonly name: $PropType['string'] | undefined;
+    readonly lastUpdated: $PropType['timestamp'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'NdjsonFileCount'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly ndjsonFileCount: $PropType['integer'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'Status'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly status: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'UpdatedAt'
+     */
+    readonly updatedAt: $PropType['timestamp'] | undefined;
     /**
      *   property status: active
      *
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'VerifiedAt'
-     */
-    readonly verifiedAt: $PropType['timestamp'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'ZeroShellAndMjsVerified'
-     */
-    readonly zeroShellAndMjsVerified: $PropType['boolean'] | undefined;
   }
   export type StrictProps = Props;
 
@@ -176,7 +164,7 @@ export interface StateRegistryCatalog extends $ObjectTypeDefinition {
     strictProps: StateRegistryCatalog.StrictProps;
     requiredProps: 'catalogId';
     apiName: 'StateRegistryCatalog';
-    description: 'Canonical blueprint.edn registry catalog entry and census snapshot for cloud-itonami/app-itonami-states (ISIC Rev.5 6390, :government/organisation-corpus).';
+    description: 'Canonical blueprint.edn registry catalog entry and census snapshot for the itonami-states corpus (ISIC Rev.5 6390, :government/organisation-corpus).';
     displayName: 'State Registry Catalog';
     icon: {
       type: 'blueprint';
@@ -184,23 +172,22 @@ export interface StateRegistryCatalog extends $ObjectTypeDefinition {
       name: 'cube';
     };
     implements: [];
-    interfaceMap: {};
-    inverseInterfaceMap: {};
+    interfaceMap: {
+      'gov.DomainGovernedArtifact': {};
+    };
+    inverseInterfaceMap: {
+      'gov.DomainGovernedArtifact': {};
+    };
     links: {
-      bpmnValidations: $ObjectMetadata.Link<BpmnArtifactValidation, true>;
-      manifests: $ObjectMetadata.Link<YataverseManifest, true>;
-      pilotRuns: $ObjectMetadata.Link<PilotExecutionRun, true>;
+      appviewProfiles: $ObjectMetadata.Link<CountryAppviewProfile, true>;
+      canonicalDomain: $ObjectMetadata.Link<SekaiShushuDomain, false>;
+      orgRecords: $ObjectMetadata.Link<GovernmentOrgRecord, true>;
+      repositoryAnchor: $ObjectMetadata.Link<RepositoryAnchor, false>;
     };
     pluralDisplayName: '';
     primaryKeyApiName: 'catalogId';
     primaryKeyType: 'string';
     properties: {
-      /**
-       *   property status: active
-       *
-       *   display name: 'AppviewDirCount'
-       */
-      appviewDirCount: $PropertyDef<'integer', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -210,9 +197,9 @@ export interface StateRegistryCatalog extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'BpmnFileCount'
+       *   display name: 'CanonicalTargetId'
        */
-      bpmnFileCount: $PropertyDef<'integer', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -222,21 +209,21 @@ export interface StateRegistryCatalog extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'CountryDirCount'
+       *   display name: 'CatalogName'
        */
-      countryDirCount: $PropertyDef<'integer', 'nullable', 'single'>;
+      catalogName: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Domain'
+       *   display name: 'CreatedAt'
        */
-      domain: $PropertyDef<'string', 'nullable', 'single'>;
+      createdAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'DryRunVerified'
+       *   display name: 'DomainKey'
        */
-      dryRunVerified: $PropertyDef<'boolean', 'nullable', 'single'>;
+      domainKey: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -252,55 +239,49 @@ export interface StateRegistryCatalog extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'ExecutionPlane'
+       *   display name: 'GovernanceStatus'
        */
-      executionPlane: $PropertyDef<'string', 'nullable', 'single'>;
+      governanceStatus: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IsicRev5'
+       *   display name: 'IsicRev5Code'
        */
-      isicRev5: $PropertyDef<'string', 'nullable', 'single'>;
+      isicRev5Code: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Name'
+       *   display name: 'LastUpdated'
        */
-      name: $PropertyDef<'string', 'nullable', 'single'>;
+      lastUpdated: $PropertyDef<'timestamp', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'NdjsonFileCount'
+       *   display name: 'OntologyVerificationState'
        */
-      ndjsonFileCount: $PropertyDef<'integer', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Status'
+       *   display name: 'RepositoryAnchorId'
        */
-      status: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'UpdatedAt'
+       */
+      updatedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
       /**
        *   property status: active
        *
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'VerifiedAt'
-       */
-      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'ZeroShellAndMjsVerified'
-       */
-      zeroShellAndMjsVerified: $PropertyDef<'boolean', 'nullable', 'single'>;
     };
     rid: 'ri.StateRegistryCatalog';
     status: 'ACTIVE';
-    titleProperty: 'name';
+    titleProperty: 'catalogId';
     type: 'object';
     visibility: undefined;
   };

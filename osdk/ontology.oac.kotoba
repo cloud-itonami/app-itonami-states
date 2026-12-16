@@ -1,0 +1,142 @@
+; Pure Kotoba S-form Companion Ontology for cloud-itonami/app-itonami-states
+; Conforms to kotoba/oac/v1 S-form (zero EDN reader tags, Data != Authority).
+; Primary executable OSDK SSOT: osdk/ontology.mts + osdk/runtime.mts
+
+(ontology cloud.itonami.itonamistatesontology.ontology
+  (:version 1)
+  (:schema-version "kotoba/oac/v1")
+  (:status :active-companion)
+  (:verification-state :hypothesis)
+  (:as-of "2026-12-16")
+  (:authority "cloud-itonami/app-itonami-states")
+  (:iri-base "https://itonami.cloud/ns/itonami-states-ontology#")
+  (:imports ["lang/ontology-as-code.kotoba" "west-manifest/docs/process-cycle/ontology/oac/governance-core.kotoba" "itonami/ontology/oac-keisan-shushu.kotoba"])
+
+  (class :itonami-states-ontology/StateRegistryCatalog
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-states-ontology/catalogId)
+    (:required [:itonami-states-ontology/catalogId :itonami-states-ontology/blueprintId :itonami-states-ontology/catalogName :itonami-states-ontology/isicRev5Code :itonami-states-ontology/domainKey :itonami-states-ontology/lastUpdated])
+    (:invariant "Every StateRegistryCatalog must carry a valid ISIC Rev.5 code and a domainKey matching :government/organisation-corpus.")
+    (:meaning "governance"))
+
+  (class :itonami-states-ontology/CountryAppviewProfile
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-states-ontology/profileId)
+    (:required [:itonami-states-ontology/profileId :itonami-states-ontology/isoAlpha3Code :itonami-states-ontology/manifestPath :itonami-states-ontology/hasAppSource :itonami-states-ontology/agentProfileVersion :itonami-states-ontology/lastSyncedAt :itonami-states-ontology/catalogId])
+    (:invariant "A CountryAppviewProfile's isoAlpha3Code must be a valid ISO-3166-1 alpha-3 code in lowercase, and its manifestPath must resolve to an existi")
+    (:meaning "representation"))
+
+  (class :itonami-states-ontology/GovernmentOrgRecord
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-states-ontology/recordId)
+    (:required [:itonami-states-ontology/recordId :itonami-states-ontology/orgKind :itonami-states-ontology/orgName :itonami-states-ontology/isoAlpha3Code :itonami-states-ontology/corpusDirectory :itonami-states-ontology/recordCount :itonami-states-ontology/ingestedAt :itonami-states-ontology/catalogId :itonami-states-ontology/profileId :itonami-states-ontology/runId])
+    (:invariant "Each GovernmentOrgRecord must belong to exactly one country identified by a valid ISO-3166-1 alpha-3 code and must reside under data/gov/.")
+    (:meaning "corpus"))
+
+  (class :itonami-states-ontology/BpmnProcessDefinition
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-states-ontology/processId)
+    (:required [:itonami-states-ontology/processId :itonami-states-ontology/processName :itonami-states-ontology/generatorToolPath :itonami-states-ontology/sourceOrgRecordId :itonami-states-ontology/taskCount :itonami-states-ontology/generatedAt :itonami-states-ontology/recordId])
+    (:invariant "A BpmnProcessDefinition must reference exactly one source GovernmentOrgRecord and must be produced by the designated BPMN generator tool.")
+    (:meaning "automation"))
+
+  (class :itonami-states-ontology/Adm2CoveragePlan
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-states-ontology/planId)
+    (:required [:itonami-states-ontology/planId :itonami-states-ontology/planTitle :itonami-states-ontology/targetCoveragePercent :itonami-states-ontology/currentCoveragePercent :itonami-states-ontology/isComplete :itonami-states-ontology/planDate])
+    (:invariant "An Adm2CoveragePlan's currentCoveragePercent must never exceed targetCoveragePercent, and isComplete must be true only when currentCoverageP")
+    (:meaning "audit"))
+
+  (class :itonami-states-ontology/CorpusIngestionRun
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-states-ontology/runId)
+    (:required [:itonami-states-ontology/runId :itonami-states-ontology/runMode :itonami-states-ontology/countriesProcessed :itonami-states-ontology/recordsEmitted :itonami-states-ontology/startedAt :itonami-states-ontology/completedAt])
+    (:invariant "A CorpusIngestionRun must have a runMode of dry-run, pilot, or production, and completedAt must be null while the run is in progress.")
+    (:meaning "execution"))
+
+  (relation :itonami-states-ontology/catalogContainsOrgRecord
+    (:from :itonami-states-ontology/StateRegistryCatalog)
+    (:to :itonami-states-ontology/GovernmentOrgRecord)
+    (:foreign-key :itonami-states-ontology/catalogId))
+
+  (relation :itonami-states-ontology/orgRecordGeneratesBpmn
+    (:from :itonami-states-ontology/GovernmentOrgRecord)
+    (:to :itonami-states-ontology/BpmnProcessDefinition)
+    (:foreign-key :itonami-states-ontology/recordId))
+
+  (relation :itonami-states-ontology/catalogCoversAppviewProfile
+    (:from :itonami-states-ontology/StateRegistryCatalog)
+    (:to :itonami-states-ontology/CountryAppviewProfile)
+    (:foreign-key :itonami-states-ontology/catalogId))
+
+  (relation :itonami-states-ontology/appviewProfileBelongsToOrgRecord
+    (:from :itonami-states-ontology/CountryAppviewProfile)
+    (:to :itonami-states-ontology/GovernmentOrgRecord)
+    (:foreign-key :itonami-states-ontology/profileId))
+
+  (relation :itonami-states-ontology/ingestionRunProducesOrgRecords
+    (:from :itonami-states-ontology/CorpusIngestionRun)
+    (:to :itonami-states-ontology/GovernmentOrgRecord)
+    (:foreign-key :itonami-states-ontology/runId))
+
+  (cross-relation :itonami-states-ontology/itonamiStatesOntologyToRepositoryAnchor
+    (:from :itonami-states-ontology/StateRegistryCatalog)
+    (:target-ontology "west-manifest.governance-core")
+    (:to :gov/RepositoryAnchor)
+    (:foreign-key :itonami-states-ontology/repositoryAnchorId))
+
+  (cross-relation :itonami-states-ontology/itonamiStatesOntologyToCanonicalParent
+    (:from :itonami-states-ontology/StateRegistryCatalog)
+    (:target-ontology "itonami.oac.keisan.shushu")
+    (:to :oac/SekaiShushuDomain)
+    (:foreign-key :itonami-states-ontology/canonicalTargetId))
+
+  (action :itonami-states-ontology/register-state-catalog-entry
+    (:target :itonami-states-ontology/StateRegistryCatalog)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Creates or updates a registry catalog entry from blueprint.edn metadata, validating ISIC Rev.5 code and domain key."))
+
+  (action :itonami-states-ontology/sync-country-appview-profile
+    (:target :itonami-states-ontology/CountryAppviewProfile)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Re-parses the kotodama.jsonld manifest and optional src/app.ts for a country appview directory, updating profile metadata and lastSyncedAt."))
+
+  (action :itonami-states-ontology/ingest-government-org-record
+    (:target :itonami-states-ontology/GovernmentOrgRecord)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Imports a single NDJSON row from the data/gov/ corpus into the ontology, assigning recordId and ingestedAt timestamp."))
+
+  (action :itonami-states-ontology/generate-bpmn-process-definition
+    (:target :itonami-states-ontology/BpmnProcessDefinition)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Invokes the BPMN generation tool to produce a process definition from a source GovernmentOrgRecord."))
+
+  (action :itonami-states-ontology/update-adm2-coverage-metrics
+    (:target :itonami-states-ontology/Adm2CoveragePlan)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Recalculates currentCoveragePercent against targetCoveragePercent for an ADM2 coverage improvement plan."))
+
+  (action :itonami-states-ontology/execute-corpus-ingestion-run
+    (:target :itonami-states-ontology/CorpusIngestionRun)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Initiates a babashka/Clojure toolchain run (etzhayyim.states.*) to build static-profile-data.json and emit ATProto putRecord bodies."))
+
+)
